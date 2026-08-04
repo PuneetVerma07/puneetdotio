@@ -7,25 +7,10 @@
 
 ---
 
-<<<<<<< HEAD:README.md
-## 👨‍💻 About Me
-I am a passionate software developer dedicated to building scalable and user-centric full-stack applications. I enjoy solving complex architectural problems and turning creative ideas into functional code.
-
-- 🔭 **Current Focus:** Building a **Transcriber App** & optimizing MERN workflows.
-- 🌱 **Learning:** Deep diving into **System Design** and **Cloud Deployments**.
-- 👯 **Collaboration:** Open for **Open Source** contributions and innovative MERN projects.
-- 💬 **Ask me about:** React, Node.js, Express, MongoDB, and UI/UX with Tailwind.
-- ⚡ **Fun Fact:** I believe every complex problem can be solved with a cup of coffee and a clean folder structure.
-
----
-
-## 🛠️ Tech Stack & Tools
-=======
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
 - [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
 ## Expanding the ESLint configuration
->>>>>>> bb65f71 (proteced data routes and auth routing):client/README.md
 
 ### **Frontend**
 <p align="left">
