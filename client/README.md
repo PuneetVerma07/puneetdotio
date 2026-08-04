@@ -7,6 +7,7 @@
 
 ---
 
+<<<<<<< HEAD:README.md
 ## 👨‍💻 About Me
 I am a passionate software developer dedicated to building scalable and user-centric full-stack applications. I enjoy solving complex architectural problems and turning creative ideas into functional code.
 
@@ -19,6 +20,12 @@ I am a passionate software developer dedicated to building scalable and user-cen
 ---
 
 ## 🛠️ Tech Stack & Tools
+=======
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+
+## Expanding the ESLint configuration
+>>>>>>> bb65f71 (proteced data routes and auth routing):client/README.md
 
 ### **Frontend**
 <p align="left">
